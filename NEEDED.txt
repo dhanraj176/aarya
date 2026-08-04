@@ -1,0 +1,15 @@
+Assets still needed from Dhanraj before/after publishing (placeholders referenced in README):
+
+1. Demo GIF or short video of a real voice turn (mic → spoken Hindi reply).
+   Suggested: screen-record `python src/pipeline.py` with the demo DB.
+2. Terminal screenshot of a full turn showing the per-stage latency line
+   (record= / transcribe= / intent= / action= / total=).
+3. Run eval/evaluate_colab.ipynb on Colab GPU -> paste table into eval/README.md,
+   commit eval/results.json, and copy the OVERALL row into the HF model card.
+4. After HF upload: verify https://huggingface.co/dhanraj176/aarya-7b resolves
+   and the README badge/link works.
+5. Optional: re-record a clean end-to-end latency table (5-10 turns, median).
+6. Optional: Colab training notebooks, if ever re-exported from Drive ->
+   training/ (strip outputs first: jupyter nbconvert --clear-output).
+7. ROTATE the Gemini API key found in D:\jarvis\.env (it is NOT in this repo,
+   but it sat in a folder that has been zipped/copied around).

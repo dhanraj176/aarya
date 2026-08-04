@@ -1,0 +1,21 @@
+# secrets — never commit
+.env
+
+# retired originals (pre-scrub data) and local-only review artifacts
+_retired/
+data/_review/
+
+# model weights (>100MB policy — published on HuggingFace instead)
+aarya_lora_final/
+aarya_lora_test/
+*.gguf
+*.safetensors
+*.pt
+*.pth
+
+# local runtime state
+db/
+logs/
+__pycache__/
+*.pyc
+_upload_bundle/

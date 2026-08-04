@@ -1,0 +1,13 @@
+# Voice pipeline (src/ + demo/). Python 3.11 recommended.
+numpy
+scipy
+sounddevice
+soundfile
+pygame
+requests
+faster-whisper>=1.0
+kokoro>=0.9
+espeakng-loader
+
+# eval/ additionally needs:
+# torch, transformers>=4.45, peft, accelerate (see eval/README.md)
